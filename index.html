@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Tamara</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="titulo">¿Qué quieres hacer con lo nuestro?</h1>
+    
+    <div class="menu-opciones" id="menu">
+        <button onclick="mostrar(1)">Nuestros silencios...</button>
+        <button onclick="mostrar(2)">Lo que escribía por ti</button>
+        <button onclick="mostrar(3)">Nuestra canción: Las Escondidas</button>
+        <button onclick="mostrar(4)">Una promesa</button>
+    </div>
+
+    <div id="seccion1" class="content-section">
+        <p class="poema">
+        No sé en qué momento te volviste costumbre,
+        ni en qué instante tu nombre empezó a doler bonito,
+        pero ahora todo lo que soy
+        tiene algo de ti escondido.
+
+        Te pienso en los silencios,
+        en las canciones que no dicen nada
+        y aún así te nombran,
+        en cada “casi” que se queda en la garganta.
+
+        Hay algo en tu forma de existir
+        que me desarma sin avisar,
+        como si el mundo bajara la voz
+        solo para escucharte respirar.
+
+        Y mírame…
+        aquí estoy, queriéndote sin medidas,
+        sin lógica, sin plan de escape,
+        apostándolo todo por una sonrisa tuya.
+
+        Porque si amar es esto,
+        entonces no quiero cura,
+        prefiero perderme mil veces
+        siempre que sea en ti.
+        </p>
+        <button class="btn-volver" onclick="volver()">Regresar</button>
+    </div>
+
+    <div id="seccion2" class="content-section">
+        <p class="mensaje-largo">
+        <strong>Yo te he pensado tanto tiempo Tamara...</strong>
+
+        Hola Tamara, ¿cómo estás? Qué pena escribirte pero quería decirte que te he extrañado mucho, te pienso todas las noches. Me acuesto pensando en ti y me levanto sintiendo el vacío de tu ausencia. Quisiera que me escribieras, no sé, tal vez si esta vez lo intentáramos sería muy diferente, pensar que la vida siempre nos quiere juntos.
+
+        En este momento estoy viendo una luciérnaga y me acuerdo de cuando estábamos en tus 15 en el glamping, disfrutamos mucho, nos reímos y compartimos tanto. Quiero decirte que eres y siempre serás el amor de mi vida. 
+
+        Por favor no dejes que nadie me reemplace, no quiero perderte. Te amo Tamara, siempre serás mi contacto de emergencia o mi último mensaje de 1-2-3. Te amo, por favor volvamos, no quiero perderte.
+        </p>
+        <button class="btn-volver" onclick="volver()">Regresar</button>
+    </div>
+
+    <div id="seccion3" class="content-section">
+        <div class="spotify-wrapper">
+            <img src="spotify.jpg" alt="Andrés Obregón" class="spotify-img" onclick="toggleMusic()">
+        </div>
+        <div class="player-status" id="statusText">▶ TOCA LA IMAGEN PARA ESCUCHAR</div>
+        <p class="dedicatoria-especial">Tamara, te amo mucho.</p>
+        
+        <audio id="miCancion">
+            <source src="cancion.mp3" type="audio/mpeg">
+        </audio>
+        
+        <button class="btn-volver" onclick="volver()">Regresar</button>
+    </div>
+
+    <div id="seccion4" class="content-section">
+        <h2 class="promesa-texto">Te estaré esperando por siempre, cachetona y linda.</h2>
+        <button class="btn-volver" onclick="volver()">Regresar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+:root {
+    --color-fondo: #2d4115; 
+    --color-texto: #f4f4f4;
+    --color-acento: #8eb359;
+    --color-carta: #1e2b0e;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(180deg, #3a531b 0%, #1e2b0e 100%);
+    color: var(--color-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.menu-opciones {
+    display: grid;
+    gap: 15px;
+}
+
+button {
+    padding: 15px;
+    border: 1px solid var(--color-acento);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    backdrop-filter: blur(5px);
+}
+
+button:hover {
+    background: var(--color-acento);
+    color: #1e2b0e;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.content-section {
+    display: none;
+    background: var(--color-carta);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    margin-top: 20px;
+    animation: slideUp 0.6s ease;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.poema {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.mensaje-largo {
+    text-align: justify;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.spotify-wrapper {
+    background: #000;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.spotify-img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.player-status {
+    margin-top: 15px;
+    color: #1DB954;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.dedicatoria-especial {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: var(--color-acento);
+    margin-top: 20px;
+}
+
+.promesa-texto {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+}
+
+.btn-volver {
+    margin-top: 25px;
+    font-size: 0.8rem;
+    padding: 10px 20px;
+    border-color: #555;
+}
